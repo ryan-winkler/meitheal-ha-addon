@@ -1,5 +1,5 @@
 name: "Meitheal Canary"
-version: "cbe2adb7c079"
+version: "7faa9c547240"
 slug: "meitheal_canary"
 description: "0.0.4 Canary preview of Meitheal. Builds can be unstable and can lose data. Use the Stable app for everyday tasks."
 url: "https://meitheal.io"
