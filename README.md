@@ -14,6 +14,16 @@ Inside Home Assistant, **Meitheal keeps track of the work your home needs** — 
 
 ---
 
+## New in Meitheal 0.0.6
+
+Open **Tasks → Calendar → Household** to see a week by person, add someone to a plan or print the schedule. Reserve time for a task without changing the deadline. On shared displays, use the discreet view to keep names, places and event titles private.
+
+![A household calendar with an example week for three people](https://raw.githubusercontent.com/ryan-winkler/meitheal/v0.0.6/docs/screenshots/household-calendar.png)
+
+**Upgrading from 0.0.5?** Let offline edits sync and [make and verify a manual backup](meitheal-hub/DOCS.md#updating-to-006). Then open **Settings → Apps → Meitheal → Update** in Home Assistant. For existing CalDAV connections, open **Settings → Connected Services → Calendar Sync** in Meitheal on each Board. Choose collections and a frequency, then select **Import selected calendars**. For **Manual only**, use **Sync now** beside the saved source.
+
+[Release notes](https://github.com/ryan-winkler/meitheal/releases/tag/v0.0.6) · [Update and setup guide](meitheal-hub/DOCS.md) · [App changelog](meitheal-hub/CHANGELOG.md)
+
 ## Why Meitheal in Home Assistant?
 
 Home Assistant already notices what happens in your house; Meitheal helps the people living there follow through without one person carrying the entire mental checklist:
