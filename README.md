@@ -20,7 +20,7 @@ Open **Tasks → Calendar → Household** to see a week by person, add someone t
 
 ![A household calendar with an example week for three people](https://raw.githubusercontent.com/ryan-winkler/meitheal/v0.0.6/docs/screenshots/household-calendar.png)
 
-**Upgrading from 0.0.5?** Let offline edits sync, then open **Settings → Apps → Meitheal → Update** in Home Assistant. For existing CalDAV connections, open **Settings → Connected Services → Calendar Sync** in Meitheal on each Board. Choose collections and a frequency, then select **Import selected calendars**.
+**Upgrading from 0.0.5?** Let offline edits sync and [make and verify a manual backup](meitheal-hub/DOCS.md#updating-to-006). Then open **Settings → Apps → Meitheal → Update** in Home Assistant. For existing CalDAV connections, open **Settings → Connected Services → Calendar Sync** in Meitheal on each Board. Choose collections and a frequency, then select **Import selected calendars**. For **Manual only**, use **Sync now** beside the saved source.
 
 [Release notes](https://github.com/ryan-winkler/meitheal/releases/tag/v0.0.6) · [Update and setup guide](meitheal-hub/DOCS.md) · [App changelog](meitheal-hub/CHANGELOG.md)
 
